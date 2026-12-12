@@ -1,0 +1,17 @@
+{
+  "name": "ひとマス韓国語",
+  "short_name": "ひとマス",
+  "description": "原稿用紙のマスにひと文字ずつ。ハングル・単語・文法・読む・聞く・書くを練習する韓国語学習アプリ。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f5f1",
+  "theme_color": "#f2f5f1",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
